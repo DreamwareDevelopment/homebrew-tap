@@ -7,19 +7,19 @@ class Bleedingfrog < Formula
   on_macos do
     on_arm do
       url "https://github.com/DreamwareDevelopment/BleedingFrog/releases/download/v0.1.1/bleedingfrog-0.1.1-macos-arm64.tar.gz"
-      sha256 "bfd7de0d866fc0ced1a3a036f5631b6f304641cea44b191873dbfd2618076ea7"
+      sha256 "a578273ef21789e293e3d8021d30af5d5fcbdd69c703bc738baf6affbeead21c"
     end
   end
 
   on_linux do
     on_intel do
       url "https://github.com/DreamwareDevelopment/BleedingFrog/releases/download/v0.1.1/bleedingfrog-0.1.1-linux-x86_64.tar.gz"
-      sha256 "c0efed67139ec0c46306967462b9b5192c18911c66426205c47c27789df1de41"
+      sha256 "ce8dd11103f89fb67abfe4c941ded4917158312c60bc806f9a5b215a6ce372c5"
     end
 
     on_arm do
       url "https://github.com/DreamwareDevelopment/BleedingFrog/releases/download/v0.1.1/bleedingfrog-0.1.1-linux-arm64.tar.gz"
-      sha256 "30ecb28592f775e90d5a14d9ec0e7223ec8d6d0f22afd2bdb963d9e732a186c8"
+      sha256 "ba25af051e509187d56505dda0609728e52b0867638ccaca08ed004664bcf610"
     end
   end
 
